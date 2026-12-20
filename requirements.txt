@@ -1,0 +1,43 @@
+Home Inventory Management
+
+A.  Side Nav Bar: 
+        0.1 Dashboard
+        1.  To Buy
+        2.  Fruits and Veggies
+            - page
+        3.  Kitchen Groceries
+            - page
+        4.  Household Items
+            - page
+        5.  Electronic Appliances
+            - page
+        6.  Attire
+            - page
+        7.  Members
+            - Vimala
+            - Velkaandhan
+            - Mummy
+            - Inba
+        8.  Documents
+            - Vehicles
+            - Insurance
+            - Purchase Reciepts
+            - Id Proofs
+            - Marksheets
+        9.  Medicines
+        10. Gardening Acessories
+        11. Pet Ascessaries
+        12. Settings
+        10. Logout
+
+B.  Main Content:
+        Out of Stock    Low Stock   Total Products     
+        Product Inventory                                       Export Button
+        All Items   In-stock    Low Stock Out of Stock 
+        Inventory Overview 
+        Item Name       Category       Status      Action   Location
+
+C.  Footer
+        About the application.
+        Help.
+        Copyright information.

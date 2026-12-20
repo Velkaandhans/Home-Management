@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Fam</title>
+    <link href="style.css"  rel="stylesheet" > 
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Nav Bar -->
+        <nav class="navbar md:navbar-expand bg-1">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html"><img src="buildings.svg" class="me-2" height=30 padding=5px >Home Management</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+            <div class="drawer-header">
+                <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+            </div>
+            <div class="drawer-body mb-2 md:mb-0">
+                <ul class="nav navbar-nav justify-content-start">
+
+                <li class="nav-item">
+                    <button class="nav-link active" type="button" data-bs-toggle="menu" aria-expanded="false">
+                    To Do
+                    </button>
+                    <div class="menu">
+                    <a class="menu-item" href="#">Urgent & Important</a>
+                    <a class="menu-item" href="#">Not-Urgent & Important</a>
+                    <a class="menu-item" href="#">Urgent & Not-Important</a>
+                    <hr class="menu-divider">
+                    <a class="menu-item" href="#">Whenever you can !!</a>
+                    </div>
+
+                <li class="nav-item">
+                    <button class="nav-link active" type="button" data-bs-toggle="menu" aria-expanded="false">
+                    To Buy
+                    </button>
+                    <div class="menu">
+                    <a class="menu-item" href="#">Fruits and Veggies</a>
+                    <a class="menu-item" href="#">Kitchen Groceries</a>
+                    <a class="menu-item" href="#">Household Items</a>
+                    <a class="menu-item" href="#">Electronic Appliances</a>
+                    <a class="menu-item" href="#">Attire</a>
+                    <a class="menu-item" href="#">Medicines</a>
+                    <hr class="menu-divider">
+                    <a class="menu-item" href="#">Gardening Acessories</a>
+                    <a class="menu-item" href="#">Pet Ascessaries</a>
+                    <a class="menu-item" href="#">Miscellaneous</a>
+                    </div>
+                </li>
+
+                <li class="nav-item">
+                    <button class="nav-link active" type="button" data-bs-toggle="menu" aria-expanded="false">
+                    Members
+                    </button>
+                    <div class="menu">
+                    <a class="menu-item" href="#">Tiger</a>
+                    <a class="menu-item" href="#">Tigress</a>
+                    <a class="menu-item" href="#">Mother Tiger</a>
+                    <a class="menu-item" href="#">Inba - The Puli Kutty</a>
+                    <hr class="menu-divider">
+                    <a class="menu-item" href="#">Sister & Co.</a>
+                    <a class="menu-item" href="#">Tigress & Co.</a>
+                    </div>
+                </li>
+
+                <li class="nav-item">
+                    <button class="nav-link active" type="button" data-bs-toggle="menu" aria-expanded="false">
+                    Documents
+                    </button>
+                    <div class="menu">
+                    <a class="menu-item" href="#">Vehicles</a>
+                    <a class="menu-item" href="#">Insurance</a>
+                    <a class="menu-item" href="#">Purchase Reciepts</a>
+                    <a class="menu-item" href="#">Id Proofs</a>
+                    <a class="menu-item" href="#">Marksheets</a>
+                    </div>
+                </li>
+
+                </ul> 
+
+                <form class="d-flex ms-auto" role="search">
+                    <input class="form-control me-2"
+                        type="search"
+                        placeholder="Search Anything"
+                        aria-label="Search">
+                        <button class="btn btn-outline-secondary" type="button">
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                width="16"
+                                height="16"
+                                fill="currentColor"
+                                viewBox="0 0 16 16">
+                                <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.099zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+                            </svg>
+                        </button>
+                </form>
+                
+            </div>
+            </dialog>
+        </div>
+        </nav>
+    <!-- Nav Bar -->
+
+    <!-- Side Bar -->
+    <div class="modal modal-sheet d-flex position-static d-block bg-body-secondary p-4 py-md-5 justify-content-center"
+        tabindex="-1"
+        role="dialog"
+        id="modalTour">
+
+        <div class="modal-dialog">
+
+            <div class="modal-content rounded-4 shadow">
+
+                <div class="modal-body p-5">
+
+                    <h2 class="fw-bold mb-0">Ippo thaan Ready Panitu iruken. </h2>
+
+                    <ul class="d-grid gap-4 my-5 list-unstyled small">
+
+                        <li class="d-flex gap-4">
+
+                            <svg class="bi text-body-secondary flex-shrink-0"
+                                width="48"
+                                height="48"
+                                aria-hidden="true">
+                                <use xlink:href="#grid-fill"></use>
+                            </svg>
+
+                            <div>
+                                <h5 class="mb-0">What You need??</h5>
+                                Enna ithula venumo sollu paniklam. Ellame panitharen unakaga!!
+                            </div>
+
+                        </li>
+
+                        <li class="d-flex gap-4">
+
+                            <svg class="bi text-warning flex-shrink-0"
+                                width="48"
+                                height="48"
+                                aria-hidden="true">
+                                <use xlink:href="#bookmark-star"></use>
+                            </svg>
+
+                            <div>
+                                <h5 class="mb-0">Double Bin System venuma?</h5>
+                                Sirappa seivom!!
+                            </div>
+
+                        </li>
+
+                        <li class="d-flex gap-4">
+
+                            <svg class="bi text-primary flex-shrink-0"
+                                width="48"
+                                height="48"
+                                aria-hidden="true">
+                                <use xlink:href="#film"></use>
+                            </svg>
+
+                            <div>
+                                <h5 class="mb-0">Namma Family Important Photos Pakanuma?</h5>
+                                Sollunga ethu venumo solunga Paniduvom!!!!!!
+                            </div>
+
+                        </li>
+
+                    </ul>
+
+                    <button type="button"
+                            class="btn btn-lg btn-primary mt-5 w-100"
+                            data-bs-dismiss="modal">
+                        En Manaiviyai nee irupatharku Nandri.....
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <!-- Side Bar -->
+
+
+    <!-- Main Content -->
+    <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+
+        <div class="col">
+
+            <div class="card mb-4 rounded-3 shadow-sm">
+
+                <div class="card-header py-3">
+                    <h4 class="my-0 fw-normal">Free? Enaku Mattum Thaan. Odipoidu</h4>
+                </div>
+
+                <div class="card-body">
+
+                    <h1 class="card-title pricing-card-title">
+                        ₹0
+                        <small class="text-body-secondary fw-light">/mo</small>
+                    </h1>
+
+                    <ul class="list-unstyled mt-3 mb-4">
+                        <li>உன் சிரிப்பில் விடிகிறது என் காலை,</li>
+                        <li>உன் குரலில் கரைகிறது என் கவலை.</li>
+                        <li>உலகமே அழகாகத் தெரிய வேண்டாம்,</li>
+                        <li>நீ அருகில் இருந்தால் போதும்…</li>
+                        <li>என் வாழ்க்கை கவிதையாகிவிடும்!</li>
+                    </ul>
+
+                    <button type="button"
+                            class="w-100 btn btn-lg btn-outline-primary">
+                        innu venuma?
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="col">
+
+            <div class="card mb-4 rounded-3 shadow-sm">
+
+                <div class="card-header py-3">
+                    <h4 class="my-0 fw-normal">Pro. Unaku Access Tharen.Unaku Mattum!</h4>
+                </div>
+
+                <div class="card-body">
+
+                    <h1 class="card-title pricing-card-title">
+                        ₹1500
+                        <small class="text-body-secondary fw-light">/mo</small>
+                    </h1>
+
+                    <ul class="list-unstyled mt-3 mb-4">
+                        <li>என் செல்ல கோபக்காரி ❤️</li>
+                        <li>உன் கோபம் மட்டும் மின்னல் வேகம்,</li>
+                        <li>உன் சமாதானம் மட்டும் கொஞ்சம் தாமதம்!</li>
+                        <li>சின்ன விஷயத்துக்கும் சுனாமி வருமே,</li>
+                        <li>அடுத்த நொடி உன் சிரிப்பில் உலகம் மலருமே!</li>
+
+                        <li class="mt-3">கோபத்தில் நீ ஒரு புயல் என்றாலும்,</li>
+                        <li>கொஞ்சலில் நீதான் என் உலகம்…</li>
+                        <li>சண்டை போட ஆயிரம் காரணம் தேடுவாய்,</li>
+                        <li>ஆனால் உன்னைக் காதலிக்க</li>
+                        <li>ஒரு காரணம் கூட தேவையில்லை! ❤️😄</li>
+                    </ul>
+
+                    <button type="button"
+                            class="w-100 btn btn-lg btn-primary">
+                        Pothuma?
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <!-- Main Content -->
+ 
+    <!-- Footer -->
+        <footer class="bg-1 py-3 mt-auto">
+            <div class="container-fluid">
+                <div class="d-flex justify-content-between align-items-center">
+
+                    <small class="text-muted">
+                        &copy; 2026 Home Management
+                    </small>
+
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-decoration-none text-muted">
+                            Ithukuela  Onnuila
+                        </a>
+                        <a href="#" class="text-decoration-none text-muted">
+                            Melaponga
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </footer>
+    <!-- Footer -->
+ 
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
+
+
